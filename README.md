@@ -1,50 +1,56 @@
 # assistive-smart-glove-home-automation
-Assistive Smart Glove for Paralyzed Individuals with Home Automation Control
+Assistive Smart Glove for Paralyzed Individuals
 
 Project Overview
 
-The Assistive Smart Glove is an IoT-based project designed to help paralyzed individuals control home appliances using hand gestures.
+The Assistive Smart Glove is an IoT-based assistive technology project designed to help paralyzed individuals improve their communication, safety, and independence.
 
-Objectives
-
-- To improve independence for paralyzed individuals.
-- To provide easy control of home appliances.
-- To develop a gesture-based home automation system.
+The system uses hand gestures and sensor-based technology to provide communication support, emergency alerts, and home automation control.
 
 Key Features
 
-- Hand gesture recognition.
-- Home appliance control.
-- IoT-based automation.
-- User-friendly operation.
+- Gesture-Based Communication
+- Finger Movement Detection
+- Flex Sensor Integration
+- Fall Detection and Emergency Alerts
+- IoT-Based Home Automation
+- Wireless Communication
+- Control of Home Appliances
 
 Hardware Components
 
-- Arduino / Microcontroller
+- Arduino Uno
+- ESP32
 - Flex Sensors
-- Bluetooth Module
-- Jumper Wires
+- SW-420 Vibration Sensor
+- 16x2 LCD Display
 - Relay Module
-- Home Appliances
+- DC-DC Buck Converter
+- Electromagnetic Buzzer
 - Power Supply
 
-Working Principle
+Technologies Used
 
-The smart glove detects hand movements using sensors. The microcontroller processes the sensor values and sends commands to control home appliances through a relay or wireless communication module.
+- Embedded Systems
+- Internet of Things (IoT)
+- Arduino Programming
+- Wi-Fi / Bluetooth Communication
 
-Applications
+Project Team
 
-- Assistive technology
-- Smart home automation
-- Healthcare support
-- Independent living assistance
+- Maithili R. Rajurkar
+- Madhura M. Gawande
+- Kashmira S. Kanfade
+- Sanjana R. Dongare
+- Vedanti D. Pihulkar
+- Surabhi V. Bhoyar
 
-Future Scope
+Project Guide
 
-- Voice control integration
-- Mobile application connectivity
-- Improved gesture recognition
+Prof. Pratyenja S. Ganorkar
 
-Conclusion
+College
 
-This project aims to support paralyzed individuals by providing an easy and convenient way to control home appliances using hand gestures.
+Sipna College of Engineering and Technology, Amravati
+
+Academic Year: 2024-25
